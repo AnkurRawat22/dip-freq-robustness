@@ -1,0 +1,1001 @@
+index,path,wnid,label,class_name
+0,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_29731.JPEG,n01440764,0,tench
+1,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_3712.JPEG,n01440764,0,tench
+2,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_10320.JPEG,n01440764,0,tench
+3,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_15560.JPEG,n01440764,0,tench
+4,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6021.JPEG,n01440764,0,tench
+5,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_5501.JPEG,n01440764,0,tench
+6,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_32420.JPEG,n01440764,0,tench
+7,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_2001.JPEG,n01440764,0,tench
+8,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_5410.JPEG,n01440764,0,tench
+9,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_27042.JPEG,n01440764,0,tench
+10,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7210.JPEG,n01440764,0,tench
+11,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_14162.JPEG,n01440764,0,tench
+12,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_5941.JPEG,n01440764,0,tench
+13,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_12131.JPEG,n01440764,0,tench
+14,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_17782.JPEG,n01440764,0,tench
+15,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_9491.JPEG,n01440764,0,tench
+16,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_11331.JPEG,n01440764,0,tench
+17,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7671.JPEG,n01440764,0,tench
+18,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_14891.JPEG,n01440764,0,tench
+19,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6421.JPEG,n01440764,0,tench
+20,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_9020.JPEG,n01440764,0,tench
+21,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7521.JPEG,n01440764,0,tench
+22,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_12241.JPEG,n01440764,0,tench
+23,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_20592.JPEG,n01440764,0,tench
+24,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_11400.JPEG,n01440764,0,tench
+25,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_10812.JPEG,n01440764,0,tench
+26,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_8601.JPEG,n01440764,0,tench
+27,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_2271.JPEG,n01440764,0,tench
+28,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_522.JPEG,n01440764,0,tench
+29,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6812.JPEG,n01440764,0,tench
+30,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_1141.JPEG,n01440764,0,tench
+31,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_26892.JPEG,n01440764,0,tench
+32,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_4260.JPEG,n01440764,0,tench
+33,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_2102.JPEG,n01440764,0,tench
+34,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7591.JPEG,n01440764,0,tench
+35,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_8052.JPEG,n01440764,0,tench
+36,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_13770.JPEG,n01440764,0,tench
+37,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6642.JPEG,n01440764,0,tench
+38,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_9772.JPEG,n01440764,0,tench
+39,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_451.JPEG,n01440764,0,tench
+40,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6301.JPEG,n01440764,0,tench
+41,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_1561.JPEG,n01440764,0,tench
+42,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_10531.JPEG,n01440764,0,tench
+43,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6572.JPEG,n01440764,0,tench
+44,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/ILSVRC2012_val_00037861.JPEG,n01440764,0,tench
+45,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_11281.JPEG,n01440764,0,tench
+46,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_3172.JPEG,n01440764,0,tench
+47,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7792.JPEG,n01440764,0,tench
+48,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/ILSVRC2012_val_00009111.JPEG,n01440764,0,tench
+49,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7610.JPEG,n01440764,0,tench
+50,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_5731.JPEG,n01440764,0,tench
+51,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_2290.JPEG,n01440764,0,tench
+52,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_14731.JPEG,n01440764,0,tench
+53,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_2162.JPEG,n01440764,0,tench
+54,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_10542.JPEG,n01440764,0,tench
+55,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_13251.JPEG,n01440764,0,tench
+56,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6962.JPEG,n01440764,0,tench
+57,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_14190.JPEG,n01440764,0,tench
+58,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_14530.JPEG,n01440764,0,tench
+59,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_12151.JPEG,n01440764,0,tench
+60,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6550.JPEG,n01440764,0,tench
+61,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_4540.JPEG,n01440764,0,tench
+62,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_11211.JPEG,n01440764,0,tench
+63,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_10910.JPEG,n01440764,0,tench
+64,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_21161.JPEG,n01440764,0,tench
+65,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_600.JPEG,n01440764,0,tench
+66,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_5680.JPEG,n01440764,0,tench
+67,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_11602.JPEG,n01440764,0,tench
+68,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_200.JPEG,n01440764,0,tench
+69,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_8600.JPEG,n01440764,0,tench
+70,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_192.JPEG,n01440764,0,tench
+71,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_11881.JPEG,n01440764,0,tench
+72,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_8442.JPEG,n01440764,0,tench
+73,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_8221.JPEG,n01440764,0,tench
+74,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_6500.JPEG,n01440764,0,tench
+75,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_8992.JPEG,n01440764,0,tench
+76,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_9152.JPEG,n01440764,0,tench
+77,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_762.JPEG,n01440764,0,tench
+78,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7272.JPEG,n01440764,0,tench
+79,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_18592.JPEG,n01440764,0,tench
+80,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_4510.JPEG,n01440764,0,tench
+81,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7982.JPEG,n01440764,0,tench
+82,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_9981.JPEG,n01440764,0,tench
+83,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_21052.JPEG,n01440764,0,tench
+84,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_710.JPEG,n01440764,0,tench
+85,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_14650.JPEG,n01440764,0,tench
+86,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_190.JPEG,n01440764,0,tench
+87,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_1310.JPEG,n01440764,0,tench
+88,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_13161.JPEG,n01440764,0,tench
+89,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_13122.JPEG,n01440764,0,tench
+90,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_10211.JPEG,n01440764,0,tench
+91,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_8521.JPEG,n01440764,0,tench
+92,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_5361.JPEG,n01440764,0,tench
+93,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_10740.JPEG,n01440764,0,tench
+94,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_11190.JPEG,n01440764,0,tench
+95,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_12021.JPEG,n01440764,0,tench
+96,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_12250.JPEG,n01440764,0,tench
+97,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_10290.JPEG,n01440764,0,tench
+98,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_7950.JPEG,n01440764,0,tench
+99,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n01440764/n01440764_8611.JPEG,n01440764,0,tench
+100,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_752.JPEG,n02102040,1,English springer spaniel
+101,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_4352.JPEG,n02102040,1,English springer spaniel
+102,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_791.JPEG,n02102040,1,English springer spaniel
+103,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_5950.JPEG,n02102040,1,English springer spaniel
+104,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3160.JPEG,n02102040,1,English springer spaniel
+105,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_5942.JPEG,n02102040,1,English springer spaniel
+106,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2852.JPEG,n02102040,1,English springer spaniel
+107,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2700.JPEG,n02102040,1,English springer spaniel
+108,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7501.JPEG,n02102040,1,English springer spaniel
+109,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6622.JPEG,n02102040,1,English springer spaniel
+110,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_4650.JPEG,n02102040,1,English springer spaniel
+111,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6552.JPEG,n02102040,1,English springer spaniel
+112,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3141.JPEG,n02102040,1,English springer spaniel
+113,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_4972.JPEG,n02102040,1,English springer spaniel
+114,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_5641.JPEG,n02102040,1,English springer spaniel
+115,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7392.JPEG,n02102040,1,English springer spaniel
+116,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7092.JPEG,n02102040,1,English springer spaniel
+117,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7841.JPEG,n02102040,1,English springer spaniel
+118,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_390.JPEG,n02102040,1,English springer spaniel
+119,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1272.JPEG,n02102040,1,English springer spaniel
+120,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3530.JPEG,n02102040,1,English springer spaniel
+121,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6851.JPEG,n02102040,1,English springer spaniel
+122,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1620.JPEG,n02102040,1,English springer spaniel
+123,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_5580.JPEG,n02102040,1,English springer spaniel
+124,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_662.JPEG,n02102040,1,English springer spaniel
+125,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7002.JPEG,n02102040,1,English springer spaniel
+126,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3610.JPEG,n02102040,1,English springer spaniel
+127,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2312.JPEG,n02102040,1,English springer spaniel
+128,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2930.JPEG,n02102040,1,English springer spaniel
+129,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/ILSVRC2012_val_00023440.JPEG,n02102040,1,English springer spaniel
+130,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3112.JPEG,n02102040,1,English springer spaniel
+131,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_8210.JPEG,n02102040,1,English springer spaniel
+132,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_970.JPEG,n02102040,1,English springer spaniel
+133,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2730.JPEG,n02102040,1,English springer spaniel
+134,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_4111.JPEG,n02102040,1,English springer spaniel
+135,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2051.JPEG,n02102040,1,English springer spaniel
+136,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3601.JPEG,n02102040,1,English springer spaniel
+137,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_4722.JPEG,n02102040,1,English springer spaniel
+138,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1172.JPEG,n02102040,1,English springer spaniel
+139,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1442.JPEG,n02102040,1,English springer spaniel
+140,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1830.JPEG,n02102040,1,English springer spaniel
+141,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7931.JPEG,n02102040,1,English springer spaniel
+142,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1102.JPEG,n02102040,1,English springer spaniel
+143,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_651.JPEG,n02102040,1,English springer spaniel
+144,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_702.JPEG,n02102040,1,English springer spaniel
+145,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6072.JPEG,n02102040,1,English springer spaniel
+146,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6770.JPEG,n02102040,1,English springer spaniel
+147,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1230.JPEG,n02102040,1,English springer spaniel
+148,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/ILSVRC2012_val_00037182.JPEG,n02102040,1,English springer spaniel
+149,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_171.JPEG,n02102040,1,English springer spaniel
+150,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7041.JPEG,n02102040,1,English springer spaniel
+151,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2302.JPEG,n02102040,1,English springer spaniel
+152,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6800.JPEG,n02102040,1,English springer spaniel
+153,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_652.JPEG,n02102040,1,English springer spaniel
+154,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1642.JPEG,n02102040,1,English springer spaniel
+155,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_981.JPEG,n02102040,1,English springer spaniel
+156,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1302.JPEG,n02102040,1,English springer spaniel
+157,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_4090.JPEG,n02102040,1,English springer spaniel
+158,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7941.JPEG,n02102040,1,English springer spaniel
+159,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1081.JPEG,n02102040,1,English springer spaniel
+160,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7452.JPEG,n02102040,1,English springer spaniel
+161,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/ILSVRC2012_val_00027182.JPEG,n02102040,1,English springer spaniel
+162,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2340.JPEG,n02102040,1,English springer spaniel
+163,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2142.JPEG,n02102040,1,English springer spaniel
+164,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7490.JPEG,n02102040,1,English springer spaniel
+165,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_5390.JPEG,n02102040,1,English springer spaniel
+166,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2572.JPEG,n02102040,1,English springer spaniel
+167,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7792.JPEG,n02102040,1,English springer spaniel
+168,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7222.JPEG,n02102040,1,English springer spaniel
+169,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6180.JPEG,n02102040,1,English springer spaniel
+170,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_4702.JPEG,n02102040,1,English springer spaniel
+171,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_690.JPEG,n02102040,1,English springer spaniel
+172,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7761.JPEG,n02102040,1,English springer spaniel
+173,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3030.JPEG,n02102040,1,English springer spaniel
+174,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1210.JPEG,n02102040,1,English springer spaniel
+175,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2750.JPEG,n02102040,1,English springer spaniel
+176,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1222.JPEG,n02102040,1,English springer spaniel
+177,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3371.JPEG,n02102040,1,English springer spaniel
+178,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_372.JPEG,n02102040,1,English springer spaniel
+179,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_4821.JPEG,n02102040,1,English springer spaniel
+180,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2112.JPEG,n02102040,1,English springer spaniel
+181,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7091.JPEG,n02102040,1,English springer spaniel
+182,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_580.JPEG,n02102040,1,English springer spaniel
+183,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_5120.JPEG,n02102040,1,English springer spaniel
+184,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1091.JPEG,n02102040,1,English springer spaniel
+185,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_671.JPEG,n02102040,1,English springer spaniel
+186,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_8132.JPEG,n02102040,1,English springer spaniel
+187,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_7412.JPEG,n02102040,1,English springer spaniel
+188,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2470.JPEG,n02102040,1,English springer spaniel
+189,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_700.JPEG,n02102040,1,English springer spaniel
+190,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3931.JPEG,n02102040,1,English springer spaniel
+191,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_5170.JPEG,n02102040,1,English springer spaniel
+192,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6400.JPEG,n02102040,1,English springer spaniel
+193,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2032.JPEG,n02102040,1,English springer spaniel
+194,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2481.JPEG,n02102040,1,English springer spaniel
+195,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1151.JPEG,n02102040,1,English springer spaniel
+196,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_1980.JPEG,n02102040,1,English springer spaniel
+197,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_2000.JPEG,n02102040,1,English springer spaniel
+198,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_3660.JPEG,n02102040,1,English springer spaniel
+199,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02102040/n02102040_6050.JPEG,n02102040,1,English springer spaniel
+200,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_1692.JPEG,n02979186,2,cassette player
+201,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_12681.JPEG,n02979186,2,cassette player
+202,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_6012.JPEG,n02979186,2,cassette player
+203,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_27110.JPEG,n02979186,2,cassette player
+204,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_9041.JPEG,n02979186,2,cassette player
+205,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_14271.JPEG,n02979186,2,cassette player
+206,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/ILSVRC2012_val_00042482.JPEG,n02979186,2,cassette player
+207,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_2842.JPEG,n02979186,2,cassette player
+208,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_9431.JPEG,n02979186,2,cassette player
+209,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_24591.JPEG,n02979186,2,cassette player
+210,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_560.JPEG,n02979186,2,cassette player
+211,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_3772.JPEG,n02979186,2,cassette player
+212,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_19412.JPEG,n02979186,2,cassette player
+213,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_8122.JPEG,n02979186,2,cassette player
+214,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_21392.JPEG,n02979186,2,cassette player
+215,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_22992.JPEG,n02979186,2,cassette player
+216,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_8751.JPEG,n02979186,2,cassette player
+217,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_9910.JPEG,n02979186,2,cassette player
+218,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_13742.JPEG,n02979186,2,cassette player
+219,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_5392.JPEG,n02979186,2,cassette player
+220,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_9470.JPEG,n02979186,2,cassette player
+221,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_27582.JPEG,n02979186,2,cassette player
+222,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_11481.JPEG,n02979186,2,cassette player
+223,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_20312.JPEG,n02979186,2,cassette player
+224,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_10591.JPEG,n02979186,2,cassette player
+225,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_4830.JPEG,n02979186,2,cassette player
+226,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_1841.JPEG,n02979186,2,cassette player
+227,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_13281.JPEG,n02979186,2,cassette player
+228,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_16241.JPEG,n02979186,2,cassette player
+229,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_3161.JPEG,n02979186,2,cassette player
+230,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_20730.JPEG,n02979186,2,cassette player
+231,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_6520.JPEG,n02979186,2,cassette player
+232,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_18581.JPEG,n02979186,2,cassette player
+233,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_21401.JPEG,n02979186,2,cassette player
+234,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_5970.JPEG,n02979186,2,cassette player
+235,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_6992.JPEG,n02979186,2,cassette player
+236,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_13250.JPEG,n02979186,2,cassette player
+237,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_19390.JPEG,n02979186,2,cassette player
+238,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_9112.JPEG,n02979186,2,cassette player
+239,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_2511.JPEG,n02979186,2,cassette player
+240,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_11550.JPEG,n02979186,2,cassette player
+241,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/ILSVRC2012_val_00008651.JPEG,n02979186,2,cassette player
+242,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_600.JPEG,n02979186,2,cassette player
+243,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_14721.JPEG,n02979186,2,cassette player
+244,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_8211.JPEG,n02979186,2,cassette player
+245,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_13851.JPEG,n02979186,2,cassette player
+246,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_7712.JPEG,n02979186,2,cassette player
+247,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_15951.JPEG,n02979186,2,cassette player
+248,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_27322.JPEG,n02979186,2,cassette player
+249,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_22681.JPEG,n02979186,2,cassette player
+250,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_5481.JPEG,n02979186,2,cassette player
+251,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_731.JPEG,n02979186,2,cassette player
+252,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_10230.JPEG,n02979186,2,cassette player
+253,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_2381.JPEG,n02979186,2,cassette player
+254,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_6122.JPEG,n02979186,2,cassette player
+255,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_2552.JPEG,n02979186,2,cassette player
+256,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_9232.JPEG,n02979186,2,cassette player
+257,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_140.JPEG,n02979186,2,cassette player
+258,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_27262.JPEG,n02979186,2,cassette player
+259,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_11.JPEG,n02979186,2,cassette player
+260,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_17312.JPEG,n02979186,2,cassette player
+261,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_13841.JPEG,n02979186,2,cassette player
+262,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_5822.JPEG,n02979186,2,cassette player
+263,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_442.JPEG,n02979186,2,cassette player
+264,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_3211.JPEG,n02979186,2,cassette player
+265,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_8861.JPEG,n02979186,2,cassette player
+266,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_6851.JPEG,n02979186,2,cassette player
+267,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_10271.JPEG,n02979186,2,cassette player
+268,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_3372.JPEG,n02979186,2,cassette player
+269,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_2002.JPEG,n02979186,2,cassette player
+270,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_930.JPEG,n02979186,2,cassette player
+271,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_2830.JPEG,n02979186,2,cassette player
+272,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_10612.JPEG,n02979186,2,cassette player
+273,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_9790.JPEG,n02979186,2,cassette player
+274,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_14630.JPEG,n02979186,2,cassette player
+275,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_491.JPEG,n02979186,2,cassette player
+276,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_11670.JPEG,n02979186,2,cassette player
+277,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_13231.JPEG,n02979186,2,cassette player
+278,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/ILSVRC2012_val_00042982.JPEG,n02979186,2,cassette player
+279,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_5980.JPEG,n02979186,2,cassette player
+280,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_25141.JPEG,n02979186,2,cassette player
+281,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_19542.JPEG,n02979186,2,cassette player
+282,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/ILSVRC2012_val_00020400.JPEG,n02979186,2,cassette player
+283,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_15800.JPEG,n02979186,2,cassette player
+284,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_811.JPEG,n02979186,2,cassette player
+285,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_4691.JPEG,n02979186,2,cassette player
+286,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_562.JPEG,n02979186,2,cassette player
+287,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_1200.JPEG,n02979186,2,cassette player
+288,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_14712.JPEG,n02979186,2,cassette player
+289,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_9811.JPEG,n02979186,2,cassette player
+290,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_15382.JPEG,n02979186,2,cassette player
+291,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_19091.JPEG,n02979186,2,cassette player
+292,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_8092.JPEG,n02979186,2,cassette player
+293,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_1450.JPEG,n02979186,2,cassette player
+294,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_12060.JPEG,n02979186,2,cassette player
+295,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_2981.JPEG,n02979186,2,cassette player
+296,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_23650.JPEG,n02979186,2,cassette player
+297,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_6882.JPEG,n02979186,2,cassette player
+298,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_10041.JPEG,n02979186,2,cassette player
+299,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n02979186/n02979186_18131.JPEG,n02979186,2,cassette player
+300,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_29462.JPEG,n03000684,3,chainsaw
+301,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_13071.JPEG,n03000684,3,chainsaw
+302,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_1692.JPEG,n03000684,3,chainsaw
+303,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_13541.JPEG,n03000684,3,chainsaw
+304,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_7012.JPEG,n03000684,3,chainsaw
+305,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_34440.JPEG,n03000684,3,chainsaw
+306,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_6992.JPEG,n03000684,3,chainsaw
+307,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_6761.JPEG,n03000684,3,chainsaw
+308,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_19792.JPEG,n03000684,3,chainsaw
+309,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_1300.JPEG,n03000684,3,chainsaw
+310,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_14351.JPEG,n03000684,3,chainsaw
+311,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_17261.JPEG,n03000684,3,chainsaw
+312,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/ILSVRC2012_val_00036092.JPEG,n03000684,3,chainsaw
+313,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_1031.JPEG,n03000684,3,chainsaw
+314,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_10302.JPEG,n03000684,3,chainsaw
+315,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_15731.JPEG,n03000684,3,chainsaw
+316,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_7790.JPEG,n03000684,3,chainsaw
+317,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_16972.JPEG,n03000684,3,chainsaw
+318,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_4081.JPEG,n03000684,3,chainsaw
+319,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_18590.JPEG,n03000684,3,chainsaw
+320,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_2060.JPEG,n03000684,3,chainsaw
+321,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_4310.JPEG,n03000684,3,chainsaw
+322,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_902.JPEG,n03000684,3,chainsaw
+323,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_8411.JPEG,n03000684,3,chainsaw
+324,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_5981.JPEG,n03000684,3,chainsaw
+325,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_7050.JPEG,n03000684,3,chainsaw
+326,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_32301.JPEG,n03000684,3,chainsaw
+327,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_672.JPEG,n03000684,3,chainsaw
+328,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_2972.JPEG,n03000684,3,chainsaw
+329,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_6640.JPEG,n03000684,3,chainsaw
+330,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_27981.JPEG,n03000684,3,chainsaw
+331,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_2102.JPEG,n03000684,3,chainsaw
+332,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_35991.JPEG,n03000684,3,chainsaw
+333,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_15071.JPEG,n03000684,3,chainsaw
+334,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_15932.JPEG,n03000684,3,chainsaw
+335,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_21831.JPEG,n03000684,3,chainsaw
+336,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_5041.JPEG,n03000684,3,chainsaw
+337,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_17811.JPEG,n03000684,3,chainsaw
+338,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/ILSVRC2012_val_00017801.JPEG,n03000684,3,chainsaw
+339,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_13920.JPEG,n03000684,3,chainsaw
+340,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_14132.JPEG,n03000684,3,chainsaw
+341,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_17182.JPEG,n03000684,3,chainsaw
+342,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_19382.JPEG,n03000684,3,chainsaw
+343,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_1960.JPEG,n03000684,3,chainsaw
+344,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_20650.JPEG,n03000684,3,chainsaw
+345,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_12052.JPEG,n03000684,3,chainsaw
+346,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_19650.JPEG,n03000684,3,chainsaw
+347,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_6160.JPEG,n03000684,3,chainsaw
+348,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_10200.JPEG,n03000684,3,chainsaw
+349,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_8560.JPEG,n03000684,3,chainsaw
+350,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_7400.JPEG,n03000684,3,chainsaw
+351,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_14632.JPEG,n03000684,3,chainsaw
+352,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_14120.JPEG,n03000684,3,chainsaw
+353,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_501.JPEG,n03000684,3,chainsaw
+354,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_1752.JPEG,n03000684,3,chainsaw
+355,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_20250.JPEG,n03000684,3,chainsaw
+356,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_24020.JPEG,n03000684,3,chainsaw
+357,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_3990.JPEG,n03000684,3,chainsaw
+358,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_13510.JPEG,n03000684,3,chainsaw
+359,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_17862.JPEG,n03000684,3,chainsaw
+360,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_9311.JPEG,n03000684,3,chainsaw
+361,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_31181.JPEG,n03000684,3,chainsaw
+362,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_16591.JPEG,n03000684,3,chainsaw
+363,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_10692.JPEG,n03000684,3,chainsaw
+364,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_18242.JPEG,n03000684,3,chainsaw
+365,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_802.JPEG,n03000684,3,chainsaw
+366,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_3470.JPEG,n03000684,3,chainsaw
+367,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_11180.JPEG,n03000684,3,chainsaw
+368,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_18020.JPEG,n03000684,3,chainsaw
+369,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_24542.JPEG,n03000684,3,chainsaw
+370,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_19272.JPEG,n03000684,3,chainsaw
+371,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_180.JPEG,n03000684,3,chainsaw
+372,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_25411.JPEG,n03000684,3,chainsaw
+373,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_12670.JPEG,n03000684,3,chainsaw
+374,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_12370.JPEG,n03000684,3,chainsaw
+375,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_410.JPEG,n03000684,3,chainsaw
+376,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_31721.JPEG,n03000684,3,chainsaw
+377,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_31000.JPEG,n03000684,3,chainsaw
+378,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_7312.JPEG,n03000684,3,chainsaw
+379,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_19720.JPEG,n03000684,3,chainsaw
+380,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_13352.JPEG,n03000684,3,chainsaw
+381,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_3161.JPEG,n03000684,3,chainsaw
+382,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_9881.JPEG,n03000684,3,chainsaw
+383,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_32320.JPEG,n03000684,3,chainsaw
+384,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_272.JPEG,n03000684,3,chainsaw
+385,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_10212.JPEG,n03000684,3,chainsaw
+386,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_7152.JPEG,n03000684,3,chainsaw
+387,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_19591.JPEG,n03000684,3,chainsaw
+388,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_931.JPEG,n03000684,3,chainsaw
+389,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_14720.JPEG,n03000684,3,chainsaw
+390,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_4271.JPEG,n03000684,3,chainsaw
+391,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_7881.JPEG,n03000684,3,chainsaw
+392,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_11821.JPEG,n03000684,3,chainsaw
+393,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_11070.JPEG,n03000684,3,chainsaw
+394,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_11701.JPEG,n03000684,3,chainsaw
+395,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_15582.JPEG,n03000684,3,chainsaw
+396,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_16242.JPEG,n03000684,3,chainsaw
+397,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_10992.JPEG,n03000684,3,chainsaw
+398,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_2340.JPEG,n03000684,3,chainsaw
+399,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03000684/n03000684_7671.JPEG,n03000684,3,chainsaw
+400,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_116072.JPEG,n03028079,4,church
+401,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_28662.JPEG,n03028079,4,church
+402,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_43102.JPEG,n03028079,4,church
+403,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_3700.JPEG,n03028079,4,church
+404,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_2321.JPEG,n03028079,4,church
+405,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_31082.JPEG,n03028079,4,church
+406,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_34051.JPEG,n03028079,4,church
+407,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_49281.JPEG,n03028079,4,church
+408,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_79790.JPEG,n03028079,4,church
+409,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_7260.JPEG,n03028079,4,church
+410,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_16361.JPEG,n03028079,4,church
+411,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_29942.JPEG,n03028079,4,church
+412,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_1102.JPEG,n03028079,4,church
+413,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_27511.JPEG,n03028079,4,church
+414,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_16501.JPEG,n03028079,4,church
+415,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_19002.JPEG,n03028079,4,church
+416,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_9662.JPEG,n03028079,4,church
+417,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_14600.JPEG,n03028079,4,church
+418,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_30181.JPEG,n03028079,4,church
+419,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_15102.JPEG,n03028079,4,church
+420,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_26852.JPEG,n03028079,4,church
+421,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_12812.JPEG,n03028079,4,church
+422,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_10451.JPEG,n03028079,4,church
+423,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_76700.JPEG,n03028079,4,church
+424,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/ILSVRC2012_val_00034021.JPEG,n03028079,4,church
+425,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_38692.JPEG,n03028079,4,church
+426,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_31481.JPEG,n03028079,4,church
+427,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_7251.JPEG,n03028079,4,church
+428,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_15381.JPEG,n03028079,4,church
+429,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_13021.JPEG,n03028079,4,church
+430,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_3492.JPEG,n03028079,4,church
+431,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_29062.JPEG,n03028079,4,church
+432,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_1870.JPEG,n03028079,4,church
+433,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_15602.JPEG,n03028079,4,church
+434,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_6452.JPEG,n03028079,4,church
+435,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_10020.JPEG,n03028079,4,church
+436,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_16111.JPEG,n03028079,4,church
+437,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_59261.JPEG,n03028079,4,church
+438,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_13981.JPEG,n03028079,4,church
+439,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_122592.JPEG,n03028079,4,church
+440,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_15262.JPEG,n03028079,4,church
+441,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_31602.JPEG,n03028079,4,church
+442,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_27902.JPEG,n03028079,4,church
+443,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_26971.JPEG,n03028079,4,church
+444,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_41101.JPEG,n03028079,4,church
+445,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_14181.JPEG,n03028079,4,church
+446,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_8132.JPEG,n03028079,4,church
+447,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_5261.JPEG,n03028079,4,church
+448,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_3400.JPEG,n03028079,4,church
+449,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_14010.JPEG,n03028079,4,church
+450,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_4612.JPEG,n03028079,4,church
+451,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_29410.JPEG,n03028079,4,church
+452,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_6372.JPEG,n03028079,4,church
+453,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_7271.JPEG,n03028079,4,church
+454,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_9500.JPEG,n03028079,4,church
+455,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_37021.JPEG,n03028079,4,church
+456,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_34851.JPEG,n03028079,4,church
+457,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_9580.JPEG,n03028079,4,church
+458,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_25612.JPEG,n03028079,4,church
+459,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_35160.JPEG,n03028079,4,church
+460,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_7301.JPEG,n03028079,4,church
+461,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_6292.JPEG,n03028079,4,church
+462,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_72360.JPEG,n03028079,4,church
+463,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_8611.JPEG,n03028079,4,church
+464,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_40510.JPEG,n03028079,4,church
+465,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_54480.JPEG,n03028079,4,church
+466,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_9320.JPEG,n03028079,4,church
+467,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/ILSVRC2012_val_00010770.JPEG,n03028079,4,church
+468,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_26272.JPEG,n03028079,4,church
+469,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_25391.JPEG,n03028079,4,church
+470,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_25542.JPEG,n03028079,4,church
+471,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/ILSVRC2012_val_00048382.JPEG,n03028079,4,church
+472,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_38351.JPEG,n03028079,4,church
+473,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_8911.JPEG,n03028079,4,church
+474,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_8361.JPEG,n03028079,4,church
+475,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_53551.JPEG,n03028079,4,church
+476,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_14210.JPEG,n03028079,4,church
+477,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_27980.JPEG,n03028079,4,church
+478,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_49041.JPEG,n03028079,4,church
+479,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_2342.JPEG,n03028079,4,church
+480,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_32580.JPEG,n03028079,4,church
+481,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_10452.JPEG,n03028079,4,church
+482,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_110420.JPEG,n03028079,4,church
+483,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_36821.JPEG,n03028079,4,church
+484,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_1002.JPEG,n03028079,4,church
+485,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_6421.JPEG,n03028079,4,church
+486,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_16811.JPEG,n03028079,4,church
+487,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_13530.JPEG,n03028079,4,church
+488,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_62551.JPEG,n03028079,4,church
+489,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_2382.JPEG,n03028079,4,church
+490,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/ILSVRC2012_val_00019331.JPEG,n03028079,4,church
+491,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_9702.JPEG,n03028079,4,church
+492,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_2592.JPEG,n03028079,4,church
+493,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_14382.JPEG,n03028079,4,church
+494,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_14021.JPEG,n03028079,4,church
+495,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_3192.JPEG,n03028079,4,church
+496,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_27662.JPEG,n03028079,4,church
+497,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_35911.JPEG,n03028079,4,church
+498,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_28242.JPEG,n03028079,4,church
+499,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03028079/n03028079_3932.JPEG,n03028079,4,church
+500,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_42702.JPEG,n03394916,5,French horn
+501,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_11330.JPEG,n03394916,5,French horn
+502,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_46672.JPEG,n03394916,5,French horn
+503,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_22661.JPEG,n03394916,5,French horn
+504,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_55552.JPEG,n03394916,5,French horn
+505,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_43251.JPEG,n03394916,5,French horn
+506,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_47651.JPEG,n03394916,5,French horn
+507,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_19491.JPEG,n03394916,5,French horn
+508,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_73490.JPEG,n03394916,5,French horn
+509,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_38162.JPEG,n03394916,5,French horn
+510,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_29911.JPEG,n03394916,5,French horn
+511,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_33291.JPEG,n03394916,5,French horn
+512,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_44000.JPEG,n03394916,5,French horn
+513,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_47560.JPEG,n03394916,5,French horn
+514,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_37960.JPEG,n03394916,5,French horn
+515,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_41541.JPEG,n03394916,5,French horn
+516,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_36772.JPEG,n03394916,5,French horn
+517,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_48121.JPEG,n03394916,5,French horn
+518,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_47212.JPEG,n03394916,5,French horn
+519,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_30671.JPEG,n03394916,5,French horn
+520,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/ILSVRC2012_val_00037592.JPEG,n03394916,5,French horn
+521,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_53581.JPEG,n03394916,5,French horn
+522,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/ILSVRC2012_val_00001492.JPEG,n03394916,5,French horn
+523,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_29500.JPEG,n03394916,5,French horn
+524,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_33490.JPEG,n03394916,5,French horn
+525,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_42732.JPEG,n03394916,5,French horn
+526,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_46521.JPEG,n03394916,5,French horn
+527,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_32522.JPEG,n03394916,5,French horn
+528,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_35200.JPEG,n03394916,5,French horn
+529,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_17141.JPEG,n03394916,5,French horn
+530,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_42452.JPEG,n03394916,5,French horn
+531,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_32730.JPEG,n03394916,5,French horn
+532,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_33662.JPEG,n03394916,5,French horn
+533,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_37321.JPEG,n03394916,5,French horn
+534,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_36752.JPEG,n03394916,5,French horn
+535,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_59222.JPEG,n03394916,5,French horn
+536,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_16781.JPEG,n03394916,5,French horn
+537,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_28651.JPEG,n03394916,5,French horn
+538,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_51680.JPEG,n03394916,5,French horn
+539,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_26260.JPEG,n03394916,5,French horn
+540,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_31032.JPEG,n03394916,5,French horn
+541,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_33260.JPEG,n03394916,5,French horn
+542,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_3522.JPEG,n03394916,5,French horn
+543,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_16212.JPEG,n03394916,5,French horn
+544,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_11571.JPEG,n03394916,5,French horn
+545,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_69132.JPEG,n03394916,5,French horn
+546,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_7000.JPEG,n03394916,5,French horn
+547,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_27071.JPEG,n03394916,5,French horn
+548,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_42422.JPEG,n03394916,5,French horn
+549,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_47852.JPEG,n03394916,5,French horn
+550,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_20420.JPEG,n03394916,5,French horn
+551,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_28381.JPEG,n03394916,5,French horn
+552,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_35801.JPEG,n03394916,5,French horn
+553,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_37571.JPEG,n03394916,5,French horn
+554,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_56022.JPEG,n03394916,5,French horn
+555,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_48881.JPEG,n03394916,5,French horn
+556,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_39880.JPEG,n03394916,5,French horn
+557,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_36771.JPEG,n03394916,5,French horn
+558,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_38861.JPEG,n03394916,5,French horn
+559,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_14162.JPEG,n03394916,5,French horn
+560,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_23411.JPEG,n03394916,5,French horn
+561,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_40302.JPEG,n03394916,5,French horn
+562,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_54570.JPEG,n03394916,5,French horn
+563,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_6742.JPEG,n03394916,5,French horn
+564,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_1130.JPEG,n03394916,5,French horn
+565,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_71910.JPEG,n03394916,5,French horn
+566,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_49731.JPEG,n03394916,5,French horn
+567,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_26391.JPEG,n03394916,5,French horn
+568,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_51071.JPEG,n03394916,5,French horn
+569,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_34492.JPEG,n03394916,5,French horn
+570,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_23942.JPEG,n03394916,5,French horn
+571,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_44882.JPEG,n03394916,5,French horn
+572,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_35620.JPEG,n03394916,5,French horn
+573,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_29722.JPEG,n03394916,5,French horn
+574,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_58402.JPEG,n03394916,5,French horn
+575,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_5511.JPEG,n03394916,5,French horn
+576,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_24532.JPEG,n03394916,5,French horn
+577,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_16601.JPEG,n03394916,5,French horn
+578,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_48491.JPEG,n03394916,5,French horn
+579,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_40160.JPEG,n03394916,5,French horn
+580,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_35271.JPEG,n03394916,5,French horn
+581,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_26102.JPEG,n03394916,5,French horn
+582,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_33380.JPEG,n03394916,5,French horn
+583,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_57530.JPEG,n03394916,5,French horn
+584,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_69060.JPEG,n03394916,5,French horn
+585,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_33352.JPEG,n03394916,5,French horn
+586,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_26040.JPEG,n03394916,5,French horn
+587,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_8120.JPEG,n03394916,5,French horn
+588,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_29580.JPEG,n03394916,5,French horn
+589,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_11582.JPEG,n03394916,5,French horn
+590,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_36911.JPEG,n03394916,5,French horn
+591,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_38530.JPEG,n03394916,5,French horn
+592,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_36420.JPEG,n03394916,5,French horn
+593,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_29611.JPEG,n03394916,5,French horn
+594,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_38841.JPEG,n03394916,5,French horn
+595,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_35812.JPEG,n03394916,5,French horn
+596,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_18901.JPEG,n03394916,5,French horn
+597,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_13492.JPEG,n03394916,5,French horn
+598,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_12292.JPEG,n03394916,5,French horn
+599,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03394916/n03394916_42200.JPEG,n03394916,5,French horn
+600,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_20280.JPEG,n03417042,6,garbage truck
+601,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_10121.JPEG,n03417042,6,garbage truck
+602,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_4552.JPEG,n03417042,6,garbage truck
+603,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_7581.JPEG,n03417042,6,garbage truck
+604,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_5691.JPEG,n03417042,6,garbage truck
+605,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_5750.JPEG,n03417042,6,garbage truck
+606,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_18582.JPEG,n03417042,6,garbage truck
+607,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_19020.JPEG,n03417042,6,garbage truck
+608,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_11871.JPEG,n03417042,6,garbage truck
+609,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_690.JPEG,n03417042,6,garbage truck
+610,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_441.JPEG,n03417042,6,garbage truck
+611,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_8581.JPEG,n03417042,6,garbage truck
+612,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_4600.JPEG,n03417042,6,garbage truck
+613,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_29722.JPEG,n03417042,6,garbage truck
+614,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_4462.JPEG,n03417042,6,garbage truck
+615,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_22482.JPEG,n03417042,6,garbage truck
+616,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_12400.JPEG,n03417042,6,garbage truck
+617,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_13871.JPEG,n03417042,6,garbage truck
+618,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_29941.JPEG,n03417042,6,garbage truck
+619,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_5670.JPEG,n03417042,6,garbage truck
+620,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_2981.JPEG,n03417042,6,garbage truck
+621,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_11552.JPEG,n03417042,6,garbage truck
+622,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_12190.JPEG,n03417042,6,garbage truck
+623,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_29412.JPEG,n03417042,6,garbage truck
+624,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_10802.JPEG,n03417042,6,garbage truck
+625,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_12050.JPEG,n03417042,6,garbage truck
+626,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_8912.JPEG,n03417042,6,garbage truck
+627,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_14690.JPEG,n03417042,6,garbage truck
+628,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_10150.JPEG,n03417042,6,garbage truck
+629,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_3272.JPEG,n03417042,6,garbage truck
+630,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_3011.JPEG,n03417042,6,garbage truck
+631,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_820.JPEG,n03417042,6,garbage truck
+632,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_29480.JPEG,n03417042,6,garbage truck
+633,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_8690.JPEG,n03417042,6,garbage truck
+634,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_4232.JPEG,n03417042,6,garbage truck
+635,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_24980.JPEG,n03417042,6,garbage truck
+636,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_201.JPEG,n03417042,6,garbage truck
+637,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_11441.JPEG,n03417042,6,garbage truck
+638,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_27231.JPEG,n03417042,6,garbage truck
+639,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_11062.JPEG,n03417042,6,garbage truck
+640,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_1262.JPEG,n03417042,6,garbage truck
+641,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_27581.JPEG,n03417042,6,garbage truck
+642,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_8501.JPEG,n03417042,6,garbage truck
+643,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_26960.JPEG,n03417042,6,garbage truck
+644,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_27022.JPEG,n03417042,6,garbage truck
+645,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_1631.JPEG,n03417042,6,garbage truck
+646,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/ILSVRC2012_val_00027110.JPEG,n03417042,6,garbage truck
+647,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_19472.JPEG,n03417042,6,garbage truck
+648,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_27780.JPEG,n03417042,6,garbage truck
+649,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_8121.JPEG,n03417042,6,garbage truck
+650,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_6312.JPEG,n03417042,6,garbage truck
+651,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_13651.JPEG,n03417042,6,garbage truck
+652,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_1841.JPEG,n03417042,6,garbage truck
+653,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/ILSVRC2012_val_00006922.JPEG,n03417042,6,garbage truck
+654,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_18232.JPEG,n03417042,6,garbage truck
+655,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_1271.JPEG,n03417042,6,garbage truck
+656,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/ILSVRC2012_val_00022172.JPEG,n03417042,6,garbage truck
+657,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_22.JPEG,n03417042,6,garbage truck
+658,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_27840.JPEG,n03417042,6,garbage truck
+659,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_1000.JPEG,n03417042,6,garbage truck
+660,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_6442.JPEG,n03417042,6,garbage truck
+661,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_19481.JPEG,n03417042,6,garbage truck
+662,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_1332.JPEG,n03417042,6,garbage truck
+663,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_17142.JPEG,n03417042,6,garbage truck
+664,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_3350.JPEG,n03417042,6,garbage truck
+665,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_12322.JPEG,n03417042,6,garbage truck
+666,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_3821.JPEG,n03417042,6,garbage truck
+667,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_802.JPEG,n03417042,6,garbage truck
+668,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_20382.JPEG,n03417042,6,garbage truck
+669,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_1280.JPEG,n03417042,6,garbage truck
+670,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_10141.JPEG,n03417042,6,garbage truck
+671,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_7472.JPEG,n03417042,6,garbage truck
+672,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_27630.JPEG,n03417042,6,garbage truck
+673,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_26102.JPEG,n03417042,6,garbage truck
+674,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_3771.JPEG,n03417042,6,garbage truck
+675,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_21862.JPEG,n03417042,6,garbage truck
+676,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_2211.JPEG,n03417042,6,garbage truck
+677,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_5371.JPEG,n03417042,6,garbage truck
+678,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_25212.JPEG,n03417042,6,garbage truck
+679,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_16871.JPEG,n03417042,6,garbage truck
+680,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_6250.JPEG,n03417042,6,garbage truck
+681,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_11452.JPEG,n03417042,6,garbage truck
+682,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_12170.JPEG,n03417042,6,garbage truck
+683,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_4980.JPEG,n03417042,6,garbage truck
+684,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_5952.JPEG,n03417042,6,garbage truck
+685,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_22532.JPEG,n03417042,6,garbage truck
+686,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_14712.JPEG,n03417042,6,garbage truck
+687,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_27931.JPEG,n03417042,6,garbage truck
+688,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_14000.JPEG,n03417042,6,garbage truck
+689,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_12711.JPEG,n03417042,6,garbage truck
+690,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_18722.JPEG,n03417042,6,garbage truck
+691,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_23771.JPEG,n03417042,6,garbage truck
+692,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_4470.JPEG,n03417042,6,garbage truck
+693,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_19842.JPEG,n03417042,6,garbage truck
+694,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_19650.JPEG,n03417042,6,garbage truck
+695,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_7111.JPEG,n03417042,6,garbage truck
+696,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_6521.JPEG,n03417042,6,garbage truck
+697,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_27861.JPEG,n03417042,6,garbage truck
+698,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_2960.JPEG,n03417042,6,garbage truck
+699,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03417042/n03417042_10402.JPEG,n03417042,6,garbage truck
+700,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13270.JPEG,n03425413,7,gas pump
+701,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_2390.JPEG,n03425413,7,gas pump
+702,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/ILSVRC2012_val_00032250.JPEG,n03425413,7,gas pump
+703,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_17591.JPEG,n03425413,7,gas pump
+704,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_12092.JPEG,n03425413,7,gas pump
+705,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_4802.JPEG,n03425413,7,gas pump
+706,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_11731.JPEG,n03425413,7,gas pump
+707,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_9940.JPEG,n03425413,7,gas pump
+708,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_18390.JPEG,n03425413,7,gas pump
+709,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_15671.JPEG,n03425413,7,gas pump
+710,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_21282.JPEG,n03425413,7,gas pump
+711,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_18360.JPEG,n03425413,7,gas pump
+712,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_7091.JPEG,n03425413,7,gas pump
+713,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13502.JPEG,n03425413,7,gas pump
+714,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_23251.JPEG,n03425413,7,gas pump
+715,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_18430.JPEG,n03425413,7,gas pump
+716,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_15630.JPEG,n03425413,7,gas pump
+717,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_27300.JPEG,n03425413,7,gas pump
+718,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_16822.JPEG,n03425413,7,gas pump
+719,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_12701.JPEG,n03425413,7,gas pump
+720,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_14740.JPEG,n03425413,7,gas pump
+721,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_19050.JPEG,n03425413,7,gas pump
+722,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_27000.JPEG,n03425413,7,gas pump
+723,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_17060.JPEG,n03425413,7,gas pump
+724,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8441.JPEG,n03425413,7,gas pump
+725,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_20992.JPEG,n03425413,7,gas pump
+726,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_11180.JPEG,n03425413,7,gas pump
+727,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_17110.JPEG,n03425413,7,gas pump
+728,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_18132.JPEG,n03425413,7,gas pump
+729,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/ILSVRC2012_val_00007471.JPEG,n03425413,7,gas pump
+730,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8670.JPEG,n03425413,7,gas pump
+731,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_6540.JPEG,n03425413,7,gas pump
+732,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_16190.JPEG,n03425413,7,gas pump
+733,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_18981.JPEG,n03425413,7,gas pump
+734,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_14361.JPEG,n03425413,7,gas pump
+735,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_17072.JPEG,n03425413,7,gas pump
+736,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_15602.JPEG,n03425413,7,gas pump
+737,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_19401.JPEG,n03425413,7,gas pump
+738,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_12712.JPEG,n03425413,7,gas pump
+739,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13971.JPEG,n03425413,7,gas pump
+740,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13012.JPEG,n03425413,7,gas pump
+741,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_15131.JPEG,n03425413,7,gas pump
+742,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13072.JPEG,n03425413,7,gas pump
+743,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_21350.JPEG,n03425413,7,gas pump
+744,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_24352.JPEG,n03425413,7,gas pump
+745,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_430.JPEG,n03425413,7,gas pump
+746,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13620.JPEG,n03425413,7,gas pump
+747,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_9241.JPEG,n03425413,7,gas pump
+748,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_19060.JPEG,n03425413,7,gas pump
+749,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_17851.JPEG,n03425413,7,gas pump
+750,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8661.JPEG,n03425413,7,gas pump
+751,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8901.JPEG,n03425413,7,gas pump
+752,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_18830.JPEG,n03425413,7,gas pump
+753,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13821.JPEG,n03425413,7,gas pump
+754,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_14722.JPEG,n03425413,7,gas pump
+755,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_19131.JPEG,n03425413,7,gas pump
+756,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_16581.JPEG,n03425413,7,gas pump
+757,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_20751.JPEG,n03425413,7,gas pump
+758,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8660.JPEG,n03425413,7,gas pump
+759,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8420.JPEG,n03425413,7,gas pump
+760,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_19261.JPEG,n03425413,7,gas pump
+761,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8062.JPEG,n03425413,7,gas pump
+762,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_7912.JPEG,n03425413,7,gas pump
+763,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_12710.JPEG,n03425413,7,gas pump
+764,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_20121.JPEG,n03425413,7,gas pump
+765,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_7371.JPEG,n03425413,7,gas pump
+766,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_732.JPEG,n03425413,7,gas pump
+767,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/ILSVRC2012_val_00000732.JPEG,n03425413,7,gas pump
+768,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_19092.JPEG,n03425413,7,gas pump
+769,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_25410.JPEG,n03425413,7,gas pump
+770,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_4792.JPEG,n03425413,7,gas pump
+771,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/ILSVRC2012_val_00004860.JPEG,n03425413,7,gas pump
+772,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_14552.JPEG,n03425413,7,gas pump
+773,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8542.JPEG,n03425413,7,gas pump
+774,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13080.JPEG,n03425413,7,gas pump
+775,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_2681.JPEG,n03425413,7,gas pump
+776,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_15700.JPEG,n03425413,7,gas pump
+777,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_21211.JPEG,n03425413,7,gas pump
+778,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_24461.JPEG,n03425413,7,gas pump
+779,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13642.JPEG,n03425413,7,gas pump
+780,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_18562.JPEG,n03425413,7,gas pump
+781,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_7292.JPEG,n03425413,7,gas pump
+782,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_12722.JPEG,n03425413,7,gas pump
+783,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_20360.JPEG,n03425413,7,gas pump
+784,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_14670.JPEG,n03425413,7,gas pump
+785,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_21202.JPEG,n03425413,7,gas pump
+786,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_17980.JPEG,n03425413,7,gas pump
+787,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_15312.JPEG,n03425413,7,gas pump
+788,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_4750.JPEG,n03425413,7,gas pump
+789,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/ILSVRC2012_val_00035211.JPEG,n03425413,7,gas pump
+790,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_13170.JPEG,n03425413,7,gas pump
+791,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_15070.JPEG,n03425413,7,gas pump
+792,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_10621.JPEG,n03425413,7,gas pump
+793,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_4130.JPEG,n03425413,7,gas pump
+794,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_14891.JPEG,n03425413,7,gas pump
+795,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_17802.JPEG,n03425413,7,gas pump
+796,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_20892.JPEG,n03425413,7,gas pump
+797,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_22071.JPEG,n03425413,7,gas pump
+798,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_17701.JPEG,n03425413,7,gas pump
+799,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03425413/n03425413_8302.JPEG,n03425413,7,gas pump
+800,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_12172.JPEG,n03445777,8,golf ball
+801,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_9380.JPEG,n03445777,8,golf ball
+802,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_18412.JPEG,n03445777,8,golf ball
+803,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3301.JPEG,n03445777,8,golf ball
+804,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2071.JPEG,n03445777,8,golf ball
+805,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_9552.JPEG,n03445777,8,golf ball
+806,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_8010.JPEG,n03445777,8,golf ball
+807,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_15152.JPEG,n03445777,8,golf ball
+808,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_6621.JPEG,n03445777,8,golf ball
+809,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_11171.JPEG,n03445777,8,golf ball
+810,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_10141.JPEG,n03445777,8,golf ball
+811,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_10862.JPEG,n03445777,8,golf ball
+812,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_1922.JPEG,n03445777,8,golf ball
+813,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2412.JPEG,n03445777,8,golf ball
+814,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5861.JPEG,n03445777,8,golf ball
+815,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3142.JPEG,n03445777,8,golf ball
+816,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_12772.JPEG,n03445777,8,golf ball
+817,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5812.JPEG,n03445777,8,golf ball
+818,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_1781.JPEG,n03445777,8,golf ball
+819,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_13960.JPEG,n03445777,8,golf ball
+820,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_10762.JPEG,n03445777,8,golf ball
+821,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_4082.JPEG,n03445777,8,golf ball
+822,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2251.JPEG,n03445777,8,golf ball
+823,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2070.JPEG,n03445777,8,golf ball
+824,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5670.JPEG,n03445777,8,golf ball
+825,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_13011.JPEG,n03445777,8,golf ball
+826,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_622.JPEG,n03445777,8,golf ball
+827,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5712.JPEG,n03445777,8,golf ball
+828,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_7251.JPEG,n03445777,8,golf ball
+829,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_15880.JPEG,n03445777,8,golf ball
+830,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5851.JPEG,n03445777,8,golf ball
+831,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_12202.JPEG,n03445777,8,golf ball
+832,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_4062.JPEG,n03445777,8,golf ball
+833,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_7382.JPEG,n03445777,8,golf ball
+834,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5941.JPEG,n03445777,8,golf ball
+835,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3981.JPEG,n03445777,8,golf ball
+836,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2041.JPEG,n03445777,8,golf ball
+837,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2262.JPEG,n03445777,8,golf ball
+838,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_4512.JPEG,n03445777,8,golf ball
+839,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3471.JPEG,n03445777,8,golf ball
+840,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_6162.JPEG,n03445777,8,golf ball
+841,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_9000.JPEG,n03445777,8,golf ball
+842,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_13161.JPEG,n03445777,8,golf ball
+843,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_13831.JPEG,n03445777,8,golf ball
+844,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_12862.JPEG,n03445777,8,golf ball
+845,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_1281.JPEG,n03445777,8,golf ball
+846,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3651.JPEG,n03445777,8,golf ball
+847,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3970.JPEG,n03445777,8,golf ball
+848,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_6551.JPEG,n03445777,8,golf ball
+849,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_4852.JPEG,n03445777,8,golf ball
+850,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_13311.JPEG,n03445777,8,golf ball
+851,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_6080.JPEG,n03445777,8,golf ball
+852,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_7931.JPEG,n03445777,8,golf ball
+853,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2332.JPEG,n03445777,8,golf ball
+854,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_9900.JPEG,n03445777,8,golf ball
+855,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_7372.JPEG,n03445777,8,golf ball
+856,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_4901.JPEG,n03445777,8,golf ball
+857,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_9270.JPEG,n03445777,8,golf ball
+858,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_16192.JPEG,n03445777,8,golf ball
+859,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_501.JPEG,n03445777,8,golf ball
+860,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5240.JPEG,n03445777,8,golf ball
+861,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5312.JPEG,n03445777,8,golf ball
+862,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2611.JPEG,n03445777,8,golf ball
+863,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5280.JPEG,n03445777,8,golf ball
+864,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_7650.JPEG,n03445777,8,golf ball
+865,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_1072.JPEG,n03445777,8,golf ball
+866,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_4520.JPEG,n03445777,8,golf ball
+867,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_8060.JPEG,n03445777,8,golf ball
+868,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_13480.JPEG,n03445777,8,golf ball
+869,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5300.JPEG,n03445777,8,golf ball
+870,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_10592.JPEG,n03445777,8,golf ball
+871,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_7181.JPEG,n03445777,8,golf ball
+872,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_16150.JPEG,n03445777,8,golf ball
+873,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_1002.JPEG,n03445777,8,golf ball
+874,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_9850.JPEG,n03445777,8,golf ball
+875,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_490.JPEG,n03445777,8,golf ball
+876,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3890.JPEG,n03445777,8,golf ball
+877,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/ILSVRC2012_val_00020502.JPEG,n03445777,8,golf ball
+878,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_5790.JPEG,n03445777,8,golf ball
+879,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_9292.JPEG,n03445777,8,golf ball
+880,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_11150.JPEG,n03445777,8,golf ball
+881,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3900.JPEG,n03445777,8,golf ball
+882,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/ILSVRC2012_val_00011581.JPEG,n03445777,8,golf ball
+883,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3391.JPEG,n03445777,8,golf ball
+884,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_10442.JPEG,n03445777,8,golf ball
+885,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_12640.JPEG,n03445777,8,golf ball
+886,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/ILSVRC2012_val_00009902.JPEG,n03445777,8,golf ball
+887,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_20061.JPEG,n03445777,8,golf ball
+888,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_8732.JPEG,n03445777,8,golf ball
+889,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_16332.JPEG,n03445777,8,golf ball
+890,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_13462.JPEG,n03445777,8,golf ball
+891,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_9102.JPEG,n03445777,8,golf ball
+892,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_2151.JPEG,n03445777,8,golf ball
+893,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_1482.JPEG,n03445777,8,golf ball
+894,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_8861.JPEG,n03445777,8,golf ball
+895,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_4371.JPEG,n03445777,8,golf ball
+896,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_4711.JPEG,n03445777,8,golf ball
+897,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3030.JPEG,n03445777,8,golf ball
+898,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_3722.JPEG,n03445777,8,golf ball
+899,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03445777/n03445777_14112.JPEG,n03445777,8,golf ball
+900,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_2760.JPEG,n03888257,9,parachute
+901,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_32391.JPEG,n03888257,9,parachute
+902,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_6491.JPEG,n03888257,9,parachute
+903,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_72911.JPEG,n03888257,9,parachute
+904,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_33070.JPEG,n03888257,9,parachute
+905,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_1421.JPEG,n03888257,9,parachute
+906,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_33931.JPEG,n03888257,9,parachute
+907,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_7921.JPEG,n03888257,9,parachute
+908,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_9650.JPEG,n03888257,9,parachute
+909,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_39552.JPEG,n03888257,9,parachute
+910,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_25611.JPEG,n03888257,9,parachute
+911,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_13242.JPEG,n03888257,9,parachute
+912,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_18181.JPEG,n03888257,9,parachute
+913,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_17421.JPEG,n03888257,9,parachute
+914,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_33481.JPEG,n03888257,9,parachute
+915,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_29090.JPEG,n03888257,9,parachute
+916,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_30712.JPEG,n03888257,9,parachute
+917,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_32682.JPEG,n03888257,9,parachute
+918,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_36831.JPEG,n03888257,9,parachute
+919,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_850.JPEG,n03888257,9,parachute
+920,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_18921.JPEG,n03888257,9,parachute
+921,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_17851.JPEG,n03888257,9,parachute
+922,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_33182.JPEG,n03888257,9,parachute
+923,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_18031.JPEG,n03888257,9,parachute
+924,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_50622.JPEG,n03888257,9,parachute
+925,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_7960.JPEG,n03888257,9,parachute
+926,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_10980.JPEG,n03888257,9,parachute
+927,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_30691.JPEG,n03888257,9,parachute
+928,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_10271.JPEG,n03888257,9,parachute
+929,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_19531.JPEG,n03888257,9,parachute
+930,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_61581.JPEG,n03888257,9,parachute
+931,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_12.JPEG,n03888257,9,parachute
+932,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_8882.JPEG,n03888257,9,parachute
+933,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_29762.JPEG,n03888257,9,parachute
+934,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_11210.JPEG,n03888257,9,parachute
+935,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_6230.JPEG,n03888257,9,parachute
+936,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_70632.JPEG,n03888257,9,parachute
+937,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_16741.JPEG,n03888257,9,parachute
+938,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_76721.JPEG,n03888257,9,parachute
+939,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_5662.JPEG,n03888257,9,parachute
+940,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_23421.JPEG,n03888257,9,parachute
+941,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_5692.JPEG,n03888257,9,parachute
+942,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_12070.JPEG,n03888257,9,parachute
+943,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_38560.JPEG,n03888257,9,parachute
+944,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_22302.JPEG,n03888257,9,parachute
+945,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_29191.JPEG,n03888257,9,parachute
+946,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_32001.JPEG,n03888257,9,parachute
+947,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_34320.JPEG,n03888257,9,parachute
+948,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_11042.JPEG,n03888257,9,parachute
+949,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_61350.JPEG,n03888257,9,parachute
+950,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_39031.JPEG,n03888257,9,parachute
+951,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_6541.JPEG,n03888257,9,parachute
+952,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_43782.JPEG,n03888257,9,parachute
+953,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_32970.JPEG,n03888257,9,parachute
+954,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_4952.JPEG,n03888257,9,parachute
+955,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_34162.JPEG,n03888257,9,parachute
+956,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_36631.JPEG,n03888257,9,parachute
+957,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_20352.JPEG,n03888257,9,parachute
+958,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_35962.JPEG,n03888257,9,parachute
+959,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_18560.JPEG,n03888257,9,parachute
+960,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_28011.JPEG,n03888257,9,parachute
+961,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_21432.JPEG,n03888257,9,parachute
+962,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_10661.JPEG,n03888257,9,parachute
+963,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_10680.JPEG,n03888257,9,parachute
+964,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_1100.JPEG,n03888257,9,parachute
+965,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_15840.JPEG,n03888257,9,parachute
+966,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_29170.JPEG,n03888257,9,parachute
+967,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/ILSVRC2012_val_00002990.JPEG,n03888257,9,parachute
+968,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_22972.JPEG,n03888257,9,parachute
+969,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/ILSVRC2012_val_00009370.JPEG,n03888257,9,parachute
+970,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_13681.JPEG,n03888257,9,parachute
+971,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_11450.JPEG,n03888257,9,parachute
+972,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_32911.JPEG,n03888257,9,parachute
+973,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_19162.JPEG,n03888257,9,parachute
+974,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_5621.JPEG,n03888257,9,parachute
+975,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_31180.JPEG,n03888257,9,parachute
+976,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_4561.JPEG,n03888257,9,parachute
+977,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_57570.JPEG,n03888257,9,parachute
+978,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_66102.JPEG,n03888257,9,parachute
+979,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_17690.JPEG,n03888257,9,parachute
+980,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_28352.JPEG,n03888257,9,parachute
+981,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_12491.JPEG,n03888257,9,parachute
+982,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_76121.JPEG,n03888257,9,parachute
+983,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_26182.JPEG,n03888257,9,parachute
+984,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_26672.JPEG,n03888257,9,parachute
+985,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_41260.JPEG,n03888257,9,parachute
+986,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_34280.JPEG,n03888257,9,parachute
+987,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_26931.JPEG,n03888257,9,parachute
+988,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_66961.JPEG,n03888257,9,parachute
+989,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_10050.JPEG,n03888257,9,parachute
+990,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_39511.JPEG,n03888257,9,parachute
+991,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_7331.JPEG,n03888257,9,parachute
+992,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_17641.JPEG,n03888257,9,parachute
+993,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_30032.JPEG,n03888257,9,parachute
+994,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_11912.JPEG,n03888257,9,parachute
+995,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_18360.JPEG,n03888257,9,parachute
+996,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_9301.JPEG,n03888257,9,parachute
+997,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_29050.JPEG,n03888257,9,parachute
+998,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_17542.JPEG,n03888257,9,parachute
+999,C:/Users/ankur/Dip_project/data/imagenette2-320/val/n03888257/n03888257_18002.JPEG,n03888257,9,parachute

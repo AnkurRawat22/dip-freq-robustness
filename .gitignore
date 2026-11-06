@@ -1,0 +1,6 @@
+data/imagenette2-320/
+data/*.npy
+results/*.npy
+results/*.npz
+results/band_noise*/*.npz
+__pycache__/
