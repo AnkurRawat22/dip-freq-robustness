@@ -1,0 +1,178 @@
+
+===== preview_perturbations: baseline distortion grid =====
+Saved figures\baseline_grid.png
+
+Mean PSNR over 50 images (should fall as level rises):
+  jpeg            L1:  33.1  L2:  32.0  L3:  31.3  L4:  30.5  L5:  29.5
+  gaussian_noise  L1:  34.1  L2:  28.2  L3:  24.7  L4:  22.3  L5:  20.5
+  defocus_blur    L1:  32.0  L2:  27.0  L3:  24.6  L4:  23.2  L5:  22.3
+
+===== plot_baselines_normalized: baseline drift, accuracy, drift vs PSNR (normalized) =====
+Saved figures/baseline_drift_vs_level.png, baseline_clip_accuracy.png, baseline_drift_vs_psnr.png
+
+===== plot_dct_bands: DCT bands, spectrum, band energy =====
+Computing band energies for all images...
+
+band      period  coeffs  energy %  removal PSNR  reach 30 dB  reach 35 dB
+B1       > 64 px      42     60.6%       14.6 dB         100%         100%
+B2      32–64 px     123     14.2%       21.1 dB          99%         100%
+B3      16–32 px     474     10.1%       22.7 dB          98%         100%
+B4       8–16 px    1876      7.2%       24.3 dB          96%         100%
+B5        4–8 px    7440      5.0%       26.0 dB          87%          98%
+B6        < 4 px   40220      2.9%       29.0 dB          60%          90%
+
+'removal PSNR' = PSNR after deleting the whole band (median over images).
+'reach X dB' = share of images where removing the band can bring PSNR down to X dB.
+
+Saved figures/dct_band_images.png, dct_spectrum.png, dct_band_energy.png and results/dct_band_energy.csv
+
+===== plot_dwt_bands: DWT bands and coefficients =====
+Computing DWT band energies for all images...
+
+band     period  coeffs  energy %  removal PSNR  reach 30 dB  reach 35 dB
+A3      > 16 px     784     82.5%       13.2 dB         100%         100%
+D3      8–16 px    2352      8.1%       23.6 dB          98%         100%
+D2       4–8 px    9408      5.8%       25.2 dB          93%         100%
+D1       2–4 px   37632      3.6%       27.7 dB          74%          96%
+
+Cross-check with the DCT bands (mean energy share; should be similar, not identical):
+  DWT A3   82.5%   vs   DCT B1+B2+B3   84.9%
+  DWT D3    8.1%   vs   DCT B4          7.2%
+  DWT D2    5.8%   vs   DCT B5          5.0%
+  DWT D1    3.6%   vs   DCT B6          2.9%
+
+Saved figures/dwt_band_images.png, dwt_coefficients.png and results/dwt_band_energy.csv
+
+===== preview_band_noise: band-noise example grids =====
+Saved figures/band_noise_psnr.png and figures/band_noise_snr.png
+
+Mean over 50 images, target PSNR 30 dB:
+  DCT PSNR  B1: 30.24  B2: 30.21  B3: 30.20  B4: 30.20  B5: 30.20  B6: 30.19
+  DCT SSIM  B1: 0.974  B2: 0.962  B3: 0.928  B4: 0.857  B5: 0.798  B6: 0.784
+  DWT PSNR  A3: 30.21  D3: 30.22  D2: 30.22  D1: 30.20
+  DWT SSIM  A3: 0.914  D3: 0.841  D2: 0.797  D1: 0.785
+
+Mean over 50 images, in-band SNR 10 dB:
+  DCT PSNR  B1: 26.16  B2: 31.78  B3: 33.57  B4: 34.85  B5: 36.74  B6: 39.90
+  DCT SSIM  B1: 0.950  B2: 0.967  B3: 0.959  B4: 0.938  B5: 0.937  B6: 0.961
+  DWT PSNR  A3: 24.54  D3: 34.21  D2: 35.80  D1: 38.17
+  DWT SSIM  A3: 0.789  D3: 0.920  D2: 0.925  D1: 0.950
+
+===== analyze_band_noise: band-noise statistics and figures =====
+Median drift between two different clean images: CLIP 0.535, DINOv2 0.985
+Normalized drift = drift / that value (0 = unchanged, 1 = as different as an unrelated image).
+
+Band rankings by mean drift ('>' = significantly larger, '≈' = not significant; paired Wilcoxon, Holm-corrected, alpha 0.05):
+  DCT 35 dB PSNR         CLIP:   B2 > B3 ≈ B4 > B5 ≈ B6 > B1
+                            DINOv2: B2 > B3 > B5 > B1 ≈ B4 > B6
+  DCT 30 dB PSNR         CLIP:   B2 > B3 > B4 > B1 > B6 > B5
+                            DINOv2: B2 > B3 > B4 > B5 > B1 > B6
+  DCT 25 dB PSNR         CLIP:   B3 > B2 > B4 > B1 > B5 > B6
+                            DINOv2: B3 > B2 > B4 > B5 > B1 > B6
+  DCT 15 dB in-band SNR  CLIP:   B1 > B2 > B3 > B4 > B6 > B5
+                            DINOv2: B1 > B2 > B3 > B4 > B5 > B6
+  DCT 10 dB in-band SNR  CLIP:   B1 > B2 > B3 > B4 > B5 > B6
+                            DINOv2: B1 > B2 > B3 > B4 > B5 > B6
+  DCT  5 dB in-band SNR  CLIP:   B1 > B2 > B3 > B4 > B5 > B6
+                            DINOv2: B1 > B2 > B3 > B4 > B5 > B6
+
+  DWT 35 dB PSNR         CLIP:   D3 > A3 > D2 > D1
+                            DINOv2: A3 > D2 > D3 > D1
+  DWT 30 dB PSNR         CLIP:   A3 > D3 > D2 ≈ D1
+                            DINOv2: A3 > D3 ≈ D2 > D1
+  DWT 25 dB PSNR         CLIP:   A3 > D3 > D2 > D1
+                            DINOv2: A3 > D3 > D2 > D1
+  DWT 15 dB in-band SNR  CLIP:   A3 > D3 > D1 > D2
+                            DINOv2: A3 > D3 > D2 > D1
+  DWT 10 dB in-band SNR  CLIP:   A3 > D3 > D2 > D1
+                            DINOv2: A3 > D3 > D2 > D1
+  DWT  5 dB in-band SNR  CLIP:   A3 > D3 > D2 > D1
+                            DINOv2: A3 > D3 > D2 > D1
+
+CLIP / DINOv2 normalized drift ratio, DCT bands (all paired tests p < 0.05 unless marked *):
+  35 dB PSNR         B1 3.09  B2 2.90  B3 3.28  B4 4.10  B5 3.37  B6 8.52
+  30 dB PSNR         B1 2.64  B2 2.45  B3 2.48  B4 2.73  B5 2.27  B6 5.34
+  25 dB PSNR         B1 2.24  B2 2.08  B3 2.00  B4 2.15  B5 1.81  B6 3.37
+  15 dB in-band SNR  B1 2.63  B2 3.22  B3 4.43  B4 6.67  B5 6.24  B6 38.35
+  10 dB in-band SNR  B1 2.22  B2 2.61  B3 3.06  B4 4.05  B5 3.80  B6 16.13
+   5 dB in-band SNR  B1 1.87  B2 2.18  B3 2.38  B4 2.75  B5 2.52  B6 8.02
+
+Saved 3 CSV files to results/ and 5 figures to figures/
+
+===== analyze_week3: quality-metric correlations, scatter, attenuation =====
+== Thu: do PSNR and SSIM predict drift? (Spearman rho, image level) ==
+   rho near -1 for PSNR or SSIM = 'higher quality, less drift' (a good predictor)
+
+   data                               PSNR CLIP PSNR DINO SSIM CLIP SSIM DINO
+   baseline: JPEG                        -0.243    -0.397    -0.332    -0.528
+   baseline: Gaussian noise              -0.644    -0.765    -0.676    -0.751
+   baseline: Defocus blur                -0.646    -0.745    -0.682    -0.814
+   baseline: all three pooled            -0.691    -0.732    -0.664    -0.739
+
+   At matched PSNR, PSNR is constant, so look at how much drift still varies across bands:
+   setting                     CLIP max/min  DINO max/min  SSIM vs drift CLIP    DINO
+   DCT noise at 35 dB                     1.54          3.87              -0.063   0.144
+   DCT noise at 30 dB                     1.64          3.51               0.132   0.180
+   DCT noise at 25 dB                     2.10          3.54               0.230   0.155
+   DWT noise at 35 dB                     1.42          2.27               0.106  -0.065
+   DWT noise at 30 dB                     1.53          2.32               0.191   0.041
+   DWT noise at 25 dB                     1.95          2.53               0.340   0.136
+
+   Everything pooled (baselines + band noise + band attenuation), image level:
+   CLIP ViT-B/32      PSNR rho -0.587   SSIM rho -0.588   (93875 images x settings)
+   DINOv2 ViT-S/14    PSNR rho -0.682   SSIM rho -0.573   (93875 images x settings)
+
+== Sat: attenuation band rankings on the common subset ('>' significant, '≈' not; paired Wilcoxon, Holm) ==
+   DCT 35 dB (898 images)  CLIP ViT-B/32    B6 > B5 > B4 > B3 > B2 > B1
+   DCT 35 dB (898 images)  DINOv2 ViT-S/14  B5 > B6 > B4 > B3 > B2 > B1
+   DCT 30 dB (596 images)  CLIP ViT-B/32    B5 > B6 > B4 > B3 > B2 > B1
+   DCT 30 dB (596 images)  DINOv2 ViT-S/14  B6 > B5 > B4 > B3 > B2 > B1
+   DWT 35 dB (964 images)  CLIP ViT-B/32    D1 > D2 > D3 > A3
+   DWT 35 dB (964 images)  DINOv2 ViT-S/14  D1 > D2 > D3 > A3
+   DWT 30 dB (739 images)  CLIP ViT-B/32    D2 > D1 > D3 > A3
+   DWT 30 dB (739 images)  DINOv2 ViT-S/14  D1 > D2 > D3 > A3
+
+== Sat: noise / attenuation drift on the same images at the same PSNR (>1 = noise moves the embedding more; * = not significant) ==
+   DCT 35 dB CLIP ViT-B/32    B1  7.64  B2  7.56  B3  4.86  B4  2.89  B5  1.75  B6  1.67
+   DCT 35 dB DINOv2 ViT-S/14  B1 11.72  B2  5.09  B3  2.85  B4  1.47  B5  1.23  B6  0.52
+   DCT 30 dB CLIP ViT-B/32    B1  6.69  B2  6.32  B3  4.21  B4  1.91  B5  0.89  B6  1.26
+   DCT 30 dB DINOv2 ViT-S/14  B1  8.62  B2  4.25  B3  2.72  B4  1.38  B5  0.94*  B6  0.39
+   DWT 35 dB CLIP ViT-B/32    A3 11.61  D3  4.75  D2  2.78  D1  2.28
+   DWT 35 dB DINOv2 ViT-S/14  A3 10.69  D3  1.54  D2  1.46  D1  0.58
+   DWT 30 dB CLIP ViT-B/32    A3  8.17  D3  2.59  D2  1.37  D1  1.58
+   DWT 30 dB DINOv2 ViT-S/14  A3  9.20  D3  1.26  D2  1.16  D1  0.59
+
+Saved 4 CSV files to results/ and 3 figures to figures/
+
+===== failure_cases: matched-PSNR failure cases =====
+Images CLIP classifies correctly and confidently when clean: 493 of 1000
+Candidate pairs (same image, PSNR within 0.5 dB, both >= 28 dB, different kind of damage):
+  clip  152247 pairs
+  dino  141766 pairs
+  flip      49 pairs
+  ssim   19368 pairs
+
+Shown in figures/failure_cases.png:
+  clip  image 902 (parachute):  A = DCT B4 turned down (30.0 dB)  vs  B = DCT B1 turned down (30.0 dB)
+  dino  image 136 (English springer spaniel):  A = DWT D3 turned down (30.0 dB)  vs  B = DCT B1 turned down (30.0 dB)
+  flip  image 389 (chainsaw):  A = DCT B2 noise (30 dB PSNR) (30.0 dB)  vs  B = JPEG quality 50 (30.1 dB)
+  ssim  image 907 (parachute):  A = DCT B3 noise (30 dB PSNR) (30.0 dB)  vs  B = DCT B6 noise (30 dB PSNR) (30.0 dB)
+
+More candidates in results/failure_pairs.csv
+
+===== sensitivity: sensitivity check figures (haar, 3 bands) =====
+
+== Wavelet: db2 (main run) vs haar ('>' significant, '≈' not; paired Wilcoxon, Holm) ==
+   'consistent' = no pair of bands is significantly ordered one way with db2 and the other way with haar
+  matched PSNR 30 dB         CLIP ViT-B/32    db2: A3 > D3 > D2 ≈ D1      haar: A3 > D3 > D1 > D2      consistent
+  matched PSNR 30 dB         DINOv2 ViT-S/14  db2: A3 > D3 ≈ D2 > D1      haar: A3 > D2 > D3 > D1      consistent
+  matched in-band SNR 10 dB  CLIP ViT-B/32    db2: A3 > D3 > D2 > D1      haar: A3 > D3 > D2 > D1      consistent
+  matched in-band SNR 10 dB  DINOv2 ViT-S/14  db2: A3 > D3 > D2 > D1      haar: A3 > D3 > D2 > D1      consistent
+
+== DCT: 6 octave bands (main run) vs 3 merged bands ==
+  matched PSNR 30 dB         CLIP ViT-B/32    6 bands: B2 > B3 > B4 > B1 > B6 > B5        3 bands: B12 > B34 > B56
+  matched PSNR 30 dB         DINOv2 ViT-S/14  6 bands: B2 > B3 > B4 > B5 > B1 > B6        3 bands: B12 > B34 > B56
+  matched in-band SNR 10 dB  CLIP ViT-B/32    6 bands: B1 > B2 > B3 > B4 > B5 > B6        3 bands: B12 > B34 > B56
+  matched in-band SNR 10 dB  DINOv2 ViT-S/14  6 bands: B1 > B2 > B3 > B4 > B5 > B6        3 bands: B12 > B34 > B56
+
+Saved figures/sensitivity_wavelet.png and figures/sensitivity_dct3.png
