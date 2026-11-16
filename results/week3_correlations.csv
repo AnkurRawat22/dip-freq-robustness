@@ -1,0 +1,45 @@
+data,metric,model,n,value
+baseline: JPEG,psnr,clip,5000,-0.2433
+baseline: JPEG,psnr,dino,5000,-0.3975
+baseline: JPEG,ssim,clip,5000,-0.3320
+baseline: JPEG,ssim,dino,5000,-0.5282
+baseline: Gaussian noise,psnr,clip,5000,-0.6443
+baseline: Gaussian noise,psnr,dino,5000,-0.7652
+baseline: Gaussian noise,ssim,clip,5000,-0.6761
+baseline: Gaussian noise,ssim,dino,5000,-0.7510
+baseline: Defocus blur,psnr,clip,5000,-0.6465
+baseline: Defocus blur,psnr,dino,5000,-0.7452
+baseline: Defocus blur,ssim,clip,5000,-0.6822
+baseline: Defocus blur,ssim,dino,5000,-0.8144
+baseline: all three pooled,psnr,clip,15000,-0.6907
+baseline: all three pooled,psnr,dino,15000,-0.7318
+baseline: all three pooled,ssim,clip,15000,-0.6639
+baseline: all three pooled,ssim,dino,15000,-0.7393
+band noise dct 35 dB,ssim_at_matched_psnr,clip,6000,-0.0634
+band noise dct 35 dB,drift_max_over_min_across_bands,clip,6000,1.5369
+band noise dct 35 dB,ssim_at_matched_psnr,dino,6000,0.1441
+band noise dct 35 dB,drift_max_over_min_across_bands,dino,6000,3.8737
+band noise dct 30 dB,ssim_at_matched_psnr,clip,6000,0.1316
+band noise dct 30 dB,drift_max_over_min_across_bands,clip,6000,1.6407
+band noise dct 30 dB,ssim_at_matched_psnr,dino,6000,0.1796
+band noise dct 30 dB,drift_max_over_min_across_bands,dino,6000,3.5143
+band noise dct 25 dB,ssim_at_matched_psnr,clip,6000,0.2298
+band noise dct 25 dB,drift_max_over_min_across_bands,clip,6000,2.0954
+band noise dct 25 dB,ssim_at_matched_psnr,dino,6000,0.1549
+band noise dct 25 dB,drift_max_over_min_across_bands,dino,6000,3.5370
+band noise dwt 35 dB,ssim_at_matched_psnr,clip,4000,0.1058
+band noise dwt 35 dB,drift_max_over_min_across_bands,clip,4000,1.4152
+band noise dwt 35 dB,ssim_at_matched_psnr,dino,4000,-0.0653
+band noise dwt 35 dB,drift_max_over_min_across_bands,dino,4000,2.2679
+band noise dwt 30 dB,ssim_at_matched_psnr,clip,4000,0.1907
+band noise dwt 30 dB,drift_max_over_min_across_bands,clip,4000,1.5311
+band noise dwt 30 dB,ssim_at_matched_psnr,dino,4000,0.0413
+band noise dwt 30 dB,drift_max_over_min_across_bands,dino,4000,2.3223
+band noise dwt 25 dB,ssim_at_matched_psnr,clip,4000,0.3395
+band noise dwt 25 dB,drift_max_over_min_across_bands,clip,4000,1.9488
+band noise dwt 25 dB,ssim_at_matched_psnr,dino,4000,0.1364
+band noise dwt 25 dB,drift_max_over_min_across_bands,dino,4000,2.5289
+all pooled,psnr,clip,93875,-0.5865
+all pooled,ssim,clip,93875,-0.5882
+all pooled,psnr,dino,93875,-0.6820
+all pooled,ssim,dino,93875,-0.5734
