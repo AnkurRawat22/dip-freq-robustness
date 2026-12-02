@@ -1,0 +1,11 @@
+# Install PyTorch with CUDA first (see README), then: pip install -r requirements.txt
+# For exact versions, run: pip freeze > requirements-lock.txt
+numpy
+scipy
+scikit-image
+opencv-python
+pillow
+matplotlib
+PyWavelets
+open_clip_torch
+torchvision

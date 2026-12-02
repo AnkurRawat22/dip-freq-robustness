@@ -5,3 +5,4 @@ results/*.npz
 results/band_noise*/*.npz
 __pycache__/
 *.npz
+*.tgz
